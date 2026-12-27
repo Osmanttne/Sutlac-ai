@@ -1,0 +1,8 @@
+# Private: your name, and what you and the cat said
+settings.json
+memory.json*
+sutlac.log
+
+# Downloaded by setup.ps1
+runner/
+model/
