@@ -1,6 +1,6 @@
 # Sütlaç ai
 
-A real cat named Sütlaç (say *sewt-laach*, like the Turkish rice pudding), living on the Windows desktop with a small AI that runs entirely on your own PC.
+A real cat named Sütlaç living on the Windows desktop with a small AI that runs entirely on your own PC.
 
 ![Sütlaç walks across a desktop, jumps onto a window, gets petted, answers a typed and a spoken message, and falls asleep](docs/demo.gif)
 
